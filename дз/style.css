@@ -1,0 +1,22 @@
+body {
+    background-color: #e8edf2;
+}
+
+header {
+    background-color: #263547;
+    color: white;
+    padding: 20px;
+}
+
+.product {
+    display: inline-block;
+    background-color: white;
+    padding: 15px;
+    margin: 10px;
+    vertical-align: top;
+}
+
+.product-image {
+   border: 2px solid #263547;
+   border-radius: 10px;
+}
